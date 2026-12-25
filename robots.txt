@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://audien-hearing.onrender.com/sitemap.xml
